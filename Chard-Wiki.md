@@ -10,7 +10,7 @@
 
 - Why does Chard exist? <br>
 
-`I bought my Chromebook in 2020 because of the Borealis VM. In 2025, Google announced they were killing it. I did not want to lose my ability to run apps and games with excellent GPU acceleration so Chard was made. Crostini has awful performance. This project is made possible because of the hard work from the ChromeOS discord community.`
+`In 2025, Google announced they were ending the Steam VM known as Borealis. I did not want to lose the ability to run apps and games with excellent GPU acceleration so Chard was made. Crostini has awful performance. This project is made possible because of the hard work from the ChromeOS discord community.`
 
 
 
