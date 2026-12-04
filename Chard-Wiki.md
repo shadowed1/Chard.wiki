@@ -1,4 +1,4 @@
-### Chard was designed first and foremost for ChromeOS, but can install on any Linux distro supporting bash.
+`Chard was designed first and foremost for ChromeOS, but can install on any Linux distro supporting bash.` <br><br>
 
 `Chard is a chroot (change root) that can safely live inside of an existing ChromeOS/Linux install to enable running apps and games with full performance!`
 
